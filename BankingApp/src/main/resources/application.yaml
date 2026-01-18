@@ -1,0 +1,7 @@
+application:
+  name: bankingapp
+  package: ie.atu.dip.bankingapp
+spring:
+  application:
+    name: ${application.name}
+
