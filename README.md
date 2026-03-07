@@ -1,0 +1,1 @@
+The aim of this project was to refactor a simple banking application and develop a comprehensive JUnit 5 test suite to validate its behaviour. The focus was on clean code, testability, and extensive automated testing, following professional software development practices.
